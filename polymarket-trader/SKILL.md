@@ -20,10 +20,25 @@ A skill for analyzing Polymarket prediction markets, identifying mispriced outco
 3. **Find mispricings** — look for markets where smart money and current price diverge
 4. **Execute targeted trades** — place at most 10 high-conviction trades; never over-extend
 
-## Prerequisites
+## Quick Start — GUI Dashboard
+
+Launch the interactive dashboard (recommended for most users):
 
 ```bash
-pip install py-clob-client requests python-dotenv
+pip install -r requirements.txt
+streamlit run dashboard.py
+```
+
+Opens at `http://localhost:8501` with four tabs:
+- **Markets** — live market browser with price bars and keyword search
+- **Whale Wallets** — ranked leaderboard of high-win-rate wallets
+- **Opportunities** — mispriced markets with edge scores and BUY recommendations
+- **Trade** — order form with dry-run preview before committing real money
+
+## Prerequisites (CLI scripts)
+
+```bash
+pip install -r requirements.txt
 ```
 
 Environment variables required for trading (read-only analysis needs none):
